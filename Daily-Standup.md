@@ -9,3 +9,4 @@
   2. Create models for data in database
 ### Roadblocks
   1. Lack of sleep
+  2. No roadblocks expected for today
