@@ -8,4 +8,4 @@
   1. Continue database design
   2. Create models for data in database
 ### Roadblocks
-  1.
+  1. Lack of sleep
