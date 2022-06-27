@@ -10,3 +10,24 @@
 ### Roadblocks
   1. Lack of sleep
   2. No roadblocks expected for today
+
+## Friday 
+### Successes
+
+
+### Planning to do
+ 
+### Roadblocks
+
+# Week of 6/26 - 7/2
+## Monday 
+### Successes
+1. Got two routes done in the API
+
+### Planning to do
+1. Write tests (Selenium and Mockito)
+ 
+### Roadblocks
+1. No tests so far
+2. Took it easy this weekend
+
