@@ -13,11 +13,12 @@
 
 ## Friday 
 ### Successes
-
+1. Implemented Database Design
 
 ### Planning to do
- 
+1. Start building API
 ### Roadblocks
+1. Not really anything I can think of
 
 # Week of 6/26 - 7/2
 ## Monday 
