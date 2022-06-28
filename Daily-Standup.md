@@ -12,6 +12,7 @@
   2. No roadblocks expected for today
 
 ## Friday 
+
 ### Successes
 1. Implemented Database Design
 
