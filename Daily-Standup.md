@@ -31,6 +31,7 @@
 ### Roadblocks
 1. No tests so far
 2. Took it easy this weekend
+
 ##Tuesday
 ###Successes
 1. Built Selenium test
