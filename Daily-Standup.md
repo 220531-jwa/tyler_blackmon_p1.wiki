@@ -33,12 +33,12 @@
 1. No tests so far
 2. Took it easy this weekend
 
-##Tuesday
-###Successes
+## Tuesday
+### Successes
 1. Built Selenium test
 
-###Planning to do
+### Planning to do
 1. Start building request form
 
-###Roadblocks
+### Roadblocks
 1. Selenium was giving me issues yesterday
