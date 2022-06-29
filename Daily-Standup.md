@@ -42,3 +42,14 @@
 
 ### Roadblocks
 1. Selenium was giving me issues yesterday
+
+## Wednesday
+### Successes
+1. Got create request route working
+2. Refactored Request table
+
+### Planning to do
+1. Populate table on home page with requests
+
+### Roadblocks
+1. Did not encounter any yesterday
